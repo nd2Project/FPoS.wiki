@@ -18,3 +18,8 @@ FPoS integra novedosos procesos que mejoran significativamente la tecnología bl
 | --------------- | ------------------------------------------------------------ |
 | Entrar a minar: | UTXO ⇒ ETXO ⇒ Esperar n bloques ⇒ **Iniciar participación**  |
 | Salir de minar: | **Detener participación** ⇒ ETXO ⇒ WTXO ⇒ Esperar n bloques ⇒ Gastar |
+
+<p align="center">
+<img src="https://nd2.io/wp-content/uploads/03-fpos-block-times_ES.png" alt="03-fpos-block-times_ES" style="zoom:50%;" /></br>
+<em> Tiempos de bloques en FPoS</em>
+</p>
